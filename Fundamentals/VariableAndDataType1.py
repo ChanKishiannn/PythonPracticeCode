@@ -40,3 +40,16 @@ print(type(height))
 #Result is: 
 #250.5
 #<class 'float'>
+
+#-------------------Multiple Assignment--------------------------------------#
+
+name, age, employeed, = "Christian", 23, True
+
+print(name)
+print(age)
+print(employeed)
+
+#Result is:
+#Christian
+#23
+#True
