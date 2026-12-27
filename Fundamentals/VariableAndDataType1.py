@@ -53,3 +53,20 @@ print(employeed)
 #Christian
 #23
 #True
+
+#-------------------Multiple Assignment Example 2--------------------------------------#
+
+Francis = ErwinJohn = Mikee = JackJack = 30
+#if the variable have same value it can minimize the code by follow the syntax above
+
+
+print(Francis)
+print(ErwinJohn)
+print(Mikee)
+print(JackJack)
+
+#Result is:
+#30
+#30
+#30
+#30
